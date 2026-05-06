@@ -1,0 +1,21 @@
+.hero{
+    background-color: #8b5cf6;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+/* button{
+    border-radius: 30%;
+    padding: 15px;
+    background-color: white;
+    color: #6366f1;
+    border: none;
+} */
+.cta-button{
+    padding-top: 20px;
+    border-radius: 30%;
+    padding: 15px;
+    background-color: white;
+    color: #6366f1;
+    border: none;
+}

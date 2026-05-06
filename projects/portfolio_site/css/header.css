@@ -1,0 +1,41 @@
+.d-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    list-style: none;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+body {
+  font-family: 'Fredoka', sans-serif;
+}
+nav{
+    margin-right: 30px;
+}
+logo{
+    margin-left: 10px;
+    font-size: 25px;
+    margin-top: 0px;
+    color: #6366f1;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.container-fluid{
+    width: 100%;
+    margin: auto;
+}
+:root {
+    --color-primary: #6366f1;    /* Indigo */
+    --color-secondary: #8b5cf6;  /* Purple */
+    --color-dark: #1e293b;       /* Slate dark */
+    --color-light: #f8fafc;      /* Slate light */
+    --color-text: #334155;       /* Slate text */
+    --font-main: 'Segoe UI', sans-serif;
+}
