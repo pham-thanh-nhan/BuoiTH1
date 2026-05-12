@@ -1,0 +1,14 @@
+.about-grid{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 80px;
+}
+.about-section{
+    display: block;
+    margin-top: 30px;
+}
+.about-image{
+   width: 220px;
+   height: 220px;
+    border-radius: 50%;
+}

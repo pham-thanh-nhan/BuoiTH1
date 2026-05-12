@@ -1,5 +1,5 @@
 .hero{
-    background-color: #8b5cf6;
+   background-color: var(--color-primary);
     color: white;
     text-align: center;
     padding: 50px;
@@ -12,10 +12,21 @@
     border: none;
 } */
 .cta-button{
-    padding-top: 20px;
-    border-radius: 30%;
-    padding: 15px;
+    display: inline-block;
+    border-radius: 999px;
+    padding: 15px 10px;
     background-color: white;
     color: #6366f1;
     border: none;
+    margin-top: 20px;
+}
+.text-opacity{
+    opacity: 0.5;
+}
+.hi-flex{
+    
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
 }
